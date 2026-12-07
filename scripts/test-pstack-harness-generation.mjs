@@ -29,6 +29,11 @@ const potetoHelp = readFileSync(join(ROOT, "pstack/skills/poteto-help/SKILL.md")
 assert.match(potetoHelp, /\/plugin marketplace add hanh9898\/vietnamese-pstack/);
 assert.match(potetoHelp, /\/plugin install pstack@vietnamese-pstack/);
 
+const statechartRenderPath = "skills/statechart/references/render.md";
+const statechartRender = readFileSync(join(ROOT, "pstack", statechartRenderPath), "utf8");
+assert.match(statechartRender, /`<style>`[^.]*ngay sau thẻ mở `<svg>`/,
+  "Statechart render guidance must put the stylesheet inside the root SVG");
+
 function frontmatter(text) {
   const match = text.match(/^---\n([\s\S]*?)\n---/);
   assert.ok(match, "expected YAML frontmatter");
@@ -109,6 +114,8 @@ try {
   const generatedPluginManifest = JSON.parse(readFileSync(generatedPlugin, "utf8"));
   assert.equal(generatedPluginManifest.name, plugin.name);
   assert.equal(generatedPluginManifest.version, sourcePlugin.version);
+  assert.equal(readFileSync(join(fixture, plugin.source, statechartRenderPath), "utf8"), statechartRender,
+    "Generated statechart render guidance must preserve the source");
   const generatedAgent = readFileSync(join(fixture, plugin.source, "agents", "poteto-agent.md"), "utf8");
   assert.equal(field(generatedAgent, "model"), "fable");
   assert.equal(field(generatedAgent, "effort"), "high");
@@ -125,4 +132,4 @@ try {
   rmSync(fixture, { recursive: true, force: true });
 }
 
-console.log("Claude Code marketplace, installation docs, plugin version, disabled skill routing, and generated agent metadata checks passed.");
+console.log("Claude Code marketplace, installation docs, plugin version, disabled skill routing, generated agent metadata, and statechart render guidance checks passed.");

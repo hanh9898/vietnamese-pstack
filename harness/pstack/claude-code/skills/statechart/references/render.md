@@ -8,7 +8,7 @@ Pele bỏ qua `theme` và `themeVariables` của Mermaid. Đặt các biến CSS
 
 File `.mmd` có một dòng `classDef` cho `breaks` và cho `mayBreak`, để mọi trình xem Mermaid đều hiển thị các dấu bug. Nó không có `classDef` cho màu nhóm, `bugPath`, hay `repeats`. Pele ghi màu của mỗi `classDef` thành một thuộc tính `style` trên node, và một thuộc tính `style` thắng một rule CSS thông thường. Vì vậy các rule cho các dấu bên dưới dùng `!important`. Không có nó, một theme tối sẽ giữ màu dấu sáng. Một dấu bug đặt màu nền và chữ, còn `bugPath` và `repeats` đặt viền. Đặt các rule của dấu sau màu nhóm, để dấu hiển thị đè lên màu nhóm.
 
-Các màu này là gợi ý. Chúng là màu của skill cũ. Đặt chúng trong một phần tử `<style>` ở đầu mỗi SVG. Mỗi SVG khi đó tuân theo cài đặt sáng hoặc tối của trình xem.
+Các màu này là gợi ý. Chúng là màu của skill cũ. Đặt khối `<style>` chứa các màu này ngay sau thẻ mở `<svg>`, làm phần tử con đầu tiên của phần tử gốc. Như vậy, SVG là XML hợp lệ và vẫn tuân theo cài đặt sáng hoặc tối của trình xem.
 
 ```css
 .pele {
