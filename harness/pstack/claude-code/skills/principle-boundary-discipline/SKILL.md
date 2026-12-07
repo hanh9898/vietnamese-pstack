@@ -1,6 +1,6 @@
 ---
 name: principle-boundary-discipline
-description: "Áp dụng khi nối dây validation, xử lý lỗi, hoặc adapter của framework. Tập trung guard ở ranh giới hệ thống (CLI, config, mạng, API bên ngoài); tin tưởng type bên trong và giữ business logic trong các hàm thuần."
+description: "Áp dụng khi tích hợp khâu kiểm tra dữ liệu, cơ chế xử lý lỗi hoặc adapter của framework. Tập trung guard ở ranh giới hệ thống (CLI, config, mạng, API bên ngoài); tin tưởng type bên trong và giữ business logic trong các hàm thuần."
 disable-model-invocation: true
 ---
 
