@@ -6,7 +6,7 @@ disable-model-invocation: true
 
 # Build the Lever
 
-Khi công việc không tầm thường, hãy xây công cụ làm nó (một codemod, script, generator, hoặc phép kiểm tra chạy lại được) thay vì làm bằng tay. Tiêu chuẩn là sự tầm thường, không phải sự lặp lại. Chỉ bỏ qua công cụ cho một vài chỉnh sửa hiển nhiên.
+Nếu công việc không đơn giản, hãy xây công cụ (codemod, script, generator hoặc phép kiểm tra có thể chạy lại) thay vì làm bằng tay. Quy tắc này áp dụng ngay cả khi chỉ làm một lần. Chỉ bỏ qua công cụ nếu công việc chỉ gồm vài chỉnh sửa hiển nhiên.
 
 - Làm đơn vị đầu tiên bằng tay, rồi xây công cụ và chứng minh nó bằng cách chạy lại trên đơn vị đó. Làm cho nó an toàn khi chạy lại.
 - Một công cụ tất định thắng việc tỏa ra song song. Khi bạn tỏa ra, hãy viết công thức, hợp đồng kiểm chứng, và các hàng rào thành một skill mà các delegate đọc và không thể sửa.
