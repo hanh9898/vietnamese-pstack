@@ -12,4 +12,4 @@ Suy ra mỗi bước từ state đang tồn tại, không phải từ điều l�
 
 Bất cứ thứ gì một lượt chạy để lại (một lock, một file tạm, một bản ghi viết dở, một job đã nhận) phải được lượt chạy tiếp theo nhận ra là cũ, bằng bằng chứng đứng vững ở bất kỳ điểm nào lượt chạy trước có thể đã dừng. Ghi vào một đường dẫn tạm và đổi tên nó vào đúng chỗ.
 
-Phép thử: điều gì xảy ra nếu cái này chạy hai lần? Nếu lượt chạy trước crash ở mọi điểm có thể thì sao? Nếu câu trả lời phụ thuộc vào những gì đã bị để lại, hãy thêm một bước hòa giải.
+Phép thử: điều gì xảy ra nếu thao tác này chạy hai lần? Với mỗi điểm mà lượt chạy trước có thể bị gián đoạn, hãy kiểm tra riêng xem điều gì xảy ra khi chạy lại. Nếu kết quả phụ thuộc vào trạng thái mà lượt trước để lại, hãy thêm một bước kiểm tra và xử lý trạng thái đó trước khi tiếp tục.
