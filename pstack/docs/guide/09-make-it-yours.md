@@ -76,7 +76,7 @@ Skill không phải là văn xuôi duy nhất bạn ship. Với tài liệu, RFC
 Một chỉnh sửa skill ảnh hưởng đến mọi session trong tương lai, nên hãy test nó như một thí nghiệm đúng nghĩa. Điều tương tự áp dụng khi dùng skill của người khác. Hãy kiểm tra nó làm agent tốt hơn trên công việc của bạn trước khi giữ lại.
 
 ```text
-/poteto-mode chạy playbook eval trên thay đổi skill này. cùng một task cho cả hai biến thể, các ứng viên không được biết.
+/poteto-mode chạy playbook eval cho thay đổi skill này. Dùng cùng một task cho cả hai biến thể, nhưng đừng cho các ứng viên biết mình đang được đánh giá.
 ```
 
 Khi một skill cứ trượt và bạn biết nó nên làm gì, hãy thay đổi và test nó trong cùng một task:
@@ -87,7 +87,7 @@ Khi một skill cứ trượt và bạn biết nó nên làm gì, hãy thay đ�
 
 Yêu cầu eval ngay từ đầu giữ cho chỉnh sửa trung thực. Một bản sửa viết ra từ một session tồi thường overfit với session đó, và qua nhiều lần sửa skill sẽ trôi dạt. Eval bắt được sự trôi dạt trước khi nó được ship.
 
-[Playbook Eval](../../skills/poteto-mode/playbooks/eval.md) được xây quanh một kiểu thất bại, hiệu ứng người quan sát. Một agent biết mình đang bị đánh giá sẽ hành xử khác đi. Nên các agent ứng viên nhận một task trông tự nhiên trong các thư mục đã được làm sạch, không bao giờ thấy chữ "eval" hay "candidate", và không bao giờ biết sự tồn tại của nhau. Một giám khảo chấm mọi output dưới các nhãn trung lập, và việc đi theo chuỗi chỉ dẫn được chấm dựa trên những file mỗi ứng viên thật sự đã đọc, không phải những gì nó tuyên bố.
+[Playbook Eval](../../skills/poteto-mode/playbooks/eval.md) được xây quanh một kiểu thất bại, hiệu ứng người quan sát. Một agent biết mình đang bị đánh giá sẽ hành xử khác đi. Nên các agent ứng viên nhận một task trông tự nhiên trong các thư mục đã được làm sạch, không bao giờ thấy chữ "eval" hay "candidate", và không bao giờ biết sự tồn tại của nhau. Một giám khảo chấm tất cả kết quả gắn nhãn trung lập mà không thấy tên model tạo ra từng kết quả. Việc tuân theo chuỗi chỉ dẫn được chấm dựa trên những file mỗi ứng viên thật sự đã đọc, không phải những gì nó tuyên bố.
 
 Hãy tự đọc mọi output trước khi chấp nhận phán quyết. Nếu bạn không đồng ý với giám khảo, hãy nghi ngờ rubric trước khi nghi ngờ phán đoán của mình.
 
