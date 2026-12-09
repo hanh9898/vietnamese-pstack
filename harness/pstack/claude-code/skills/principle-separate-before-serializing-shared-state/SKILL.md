@@ -1,6 +1,6 @@
 ---
 name: principle-separate-before-serializing-shared-state
-description: "Áp dụng khi các tác nhân đồng thời có thể ghi vào cùng một file, branch, key, hoặc state object. Loại bỏ việc dùng chung trước; chỉ tuần tự hóa về mặt cấu trúc khi một bên ghi dùng chung duy nhất là một bất biến thật."
+description: "Áp dụng khi các tác nhân đồng thời có thể ghi vào cùng một file, branch, key, hoặc state object. Loại bỏ việc dùng chung trước; chỉ tuần tự hóa về mặt cấu trúc khi các thao tác ghi bắt buộc phải dùng chung một đích."
 disable-model-invocation: true
 ---
 
