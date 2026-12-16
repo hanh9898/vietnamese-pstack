@@ -27,7 +27,7 @@ Khớp với hình dạng `readonly __brand: 'X'`. Đừng tự nghĩ ra một q
 
 ## Discriminated unions
 
-Mô hình hóa các biến thể bằng một discriminant literal. Mọi biến thể dùng chung tên field và giá trị của mỗi biến thể là duy nhất, nên các tổ hợp không thể không biểu diễn được.
+Mô hình hóa các biến thể bằng một discriminant literal. Mọi biến thể dùng chung tên field và giá trị của mỗi biến thể là duy nhất, nên không thể biểu diễn các tổ hợp bất khả thi.
 
 ```ts
 // Don't. Boolean + optionals lets contradictory states exist.
