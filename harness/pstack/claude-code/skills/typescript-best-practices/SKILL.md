@@ -11,7 +11,7 @@ disable-model-invocation: true
 
 | Quy tắc | Tóm tắt |
 |------|---------|
-| Discriminated union | Mô hình hóa các biến thể bằng một discriminant literal `kind` để các trạng thái không thể không biểu diễn được. Không dùng túi field tùy chọn. |
+| Discriminated union | Mô hình hóa các biến thể bằng một discriminant literal `kind` để không thể biểu diễn các trạng thái bất khả thi. Không dùng túi field tùy chọn. |
 | Branded type | Brand các primitive bằng `& { readonly __brand: "X" }` để chúng không bị lẫn lộn. Validate một lần tại ranh giới. Một brand đến từ một type guard có kiểm chứng (`input is AgentId`), không bao giờ từ `as`. |
 | Mô hình hóa kiến tạo | Xây hình dạng để giá trị bất hợp lệ không thể được tạo ra. `[T, ...T[]]` cho không rỗng, `[T, T][]` cho độ dài chẵn, `start` cộng `duration` cho một khoảng. Không phải một guard runtime, không phải mong ước về refinement type. |
 | Type toàn phần đơn giản nhất | Giữ `T[]` khi mọi thao tác trên nó vẫn toàn phần. Chỉ nâng lên `NonEmpty<T>` ở nơi type lỏng lẻo buộc phải dùng `!`, một cast, hoặc một throw "không bao giờ nên xảy ra". |
