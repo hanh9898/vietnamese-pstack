@@ -1,6 +1,6 @@
 # Thiết kế trước khi viết code
 
-Một lần thử duy nhất cho một thiết kế khó sẽ khóa chặt hình dạng đầu tiên mà model nghĩ ra. `/architect` chốt các type và ranh giới trước khi cài đặt. `/arena` chạy nhiều lần thử với cùng một brief và hợp nhất những phần tốt nhất. `/interrogate` để các model khác cố phá kết quả. Khi công việc là độ bao phủ thay vì tổng hợp thiết kế, `/swarm` tỏa ra các lát cắt hoặc các cuộc đua và gộp kết quả của chúng.
+Một lần thử duy nhất cho một thiết kế khó sẽ khóa chặt hình dạng đầu tiên mà model nghĩ ra. `/architect` chốt các type và ranh giới trước khi viết code. `/arena` chạy nhiều lần thử với cùng một brief và hợp nhất những phần tốt nhất. `/interrogate` để các model khác cố phá kết quả. Khi công việc là độ bao phủ thay vì tổng hợp thiết kế, `/swarm` tỏa ra các lát cắt hoặc các cuộc đua và gộp kết quả của chúng.
 
 Hai sai lầm thiết kế phổ biến nhất là nhận thiết kế đầu tiên của agent và trau chuốt một kế hoạch chưa có dòng code nào kiểm thử. Trang này sửa cả hai. Bạn lập kế hoạch thông qua code. Prototype trả lời các câu hỏi còn mở, một README hoặc tutorial đặt ra mục tiêu, và kế hoạch viết ra đến sau cùng.
 
@@ -90,7 +90,7 @@ Với một package hoặc API mà code khác sẽ dùng, hãy bắt đầu bằ
 /poteto-mode viết trước một tutorial về cách tôi sẽ dùng config package mới. rồi /teach tôi tại sao nó tốt hơn cái hiện tại.
 ```
 
-Viết tutorial trước buộc bạn nhìn từ góc độ caller. Bạn mô tả API cho một người dùng giả định và đi ngược về phần cài đặt. Tài liệu đó cũng trở thành một mục tiêu cụ thể để agent đối chiếu công việc của chính mình. Gọi tên [`/technical-writing`](../../skills/technical-writing/SKILL.md) khi bản thân tài liệu quan trọng, để một tutorial vẫn là tutorial thay vì trôi dạt thành vừa reference vừa giải thích cùng lúc.
+Viết tutorial trước buộc bạn nhìn từ góc độ caller. Bạn mô tả API cho một người dùng giả định và đi ngược về phần triển khai. Tài liệu đó cũng trở thành một mục tiêu cụ thể để agent đối chiếu công việc của chính mình. Gọi tên [`/technical-writing`](../../skills/technical-writing/SKILL.md) khi bản thân tài liệu quan trọng, để một tutorial vẫn là tutorial thay vì trôi dạt thành vừa reference vừa giải thích cùng lúc.
 
 ## Lập kế hoạch sau khi thiết kế đã chốt
 
@@ -100,7 +100,7 @@ pstack không có skill lập kế hoạch, và đó là có chủ đích. Khi b
 /poteto-mode biến thiết kế này thành một kế hoạch. các PR nhỏ có thể kiểm chứng, mỗi PR có các bước kiểm chứng riêng.
 ```
 
-[Playbook Multi-phase plan](../../skills/poteto-mode/playbooks/multi-phase-plan.md) giải quyết mọi câu hỏi mở còn lại bằng prototype, rồi viết mỗi PR một phần, mỗi phần kết thúc bằng bằng chứng rằng thay đổi hoạt động. Chỉ một bộ test pass thôi thì không được tính là bằng chứng đó. Kế hoạch là sản phẩm bàn giao. Playbook không cài đặt nó, và việc thực thi chỉ bắt đầu khi bạn bảo bắt đầu.
+[Playbook Multi-phase plan](../../skills/poteto-mode/playbooks/multi-phase-plan.md) giải quyết mọi câu hỏi mở còn lại bằng prototype, rồi viết mỗi PR một phần, mỗi phần kết thúc bằng bằng chứng rằng thay đổi hoạt động. Chỉ một bộ test pass thôi thì không được tính là bằng chứng đó. Kế hoạch là sản phẩm bàn giao. Playbook không triển khai kế hoạch đó, và việc thực thi chỉ bắt đầu khi bạn bảo bắt đầu.
 
 Với một migration, hãy nói rõ tiêu chuẩn trong prompt:
 
