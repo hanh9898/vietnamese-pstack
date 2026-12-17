@@ -1,6 +1,6 @@
 ### Multi-phase or multi-PR plan
 
-**Bạn sở hữu kế hoạch, không phải code. Kế hoạch là một checklist mà một chủ sở hữu chạy từng ô một và operator kiểm toán từ bằng chứng.** Kế hoạch là sản phẩm bàn giao. Đừng cài đặt.
+**Bạn sở hữu kế hoạch, không phải code. Kế hoạch là một checklist mà một chủ sở hữu chạy từng ô một và operator kiểm toán từ bằng chứng.** Kế hoạch là sản phẩm bàn giao. Đừng triển khai kế hoạch.
 
 1. Khi thay đổi chỉ gồm một hoặc hai file với cách tiếp cận hiển nhiên, hãy bỏ qua kế hoạch. Nói vậy và dừng lại.
 2. Giải quyết các câu hỏi còn mở bằng prototype trước khi viết, theo `playbooks/prototype.md`. Chỉ hỏi operator về một quyết định sản phẩm hoặc sở thích mà không lượt chạy nào giải quyết được.
