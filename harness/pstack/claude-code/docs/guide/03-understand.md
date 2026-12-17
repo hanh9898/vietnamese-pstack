@@ -11,10 +11,10 @@ pstack cho bạn bốn lối vào. `/how` giải thích code hiện đang làm g
 Khi nguyên nhân chưa rõ, hãy yêu cầu phát hiện, không phải bản sửa:
 
 ```text
-/poteto-mode điều tra tại sao các background job bị timeout vài tiếng một lần. cho tôi biết những gì ta đã biết, dữ liệu bạn đã dùng, và các giả thuyết tốt nhất của bạn. chưa thay đổi code nào.
+/poteto-mode điều tra tại sao các background job bị timeout vài tiếng một lần. cho tôi biết những gì ta đã biết, dữ liệu bạn đã dùng, và các giả thuyết tốt nhất của bạn. đừng sửa code nào vội.
 ```
 
-"chưa thay đổi code nào" chuyển việc này sang [playbook Investigation](../../skills/poteto-mode/playbooks/investigation.md). Nó lần theo code, thêm `/why` cho các câu hỏi về động cơ, và trả về một lời giải thích có trích dẫn. Với một lựa chọn giữa các phương án, nó trả về một đề xuất kèm bảng đánh đổi. Hỏi "dữ liệu bạn đã dùng" buộc agent tách bằng chứng khỏi phỏng đoán. Khi các phát hiện chỉ ra một bản sửa, hãy bắt đầu bản sửa đó như một task mới.
+"đừng sửa code nào vội" chuyển việc này sang [playbook Investigation](../../skills/poteto-mode/playbooks/investigation.md). Nó lần theo code, thêm `/why` cho các câu hỏi về động cơ, và trả về một lời giải thích có trích dẫn. Với một lựa chọn giữa các phương án, nó trả về một đề xuất kèm bảng đánh đổi. Hỏi "dữ liệu bạn đã dùng" buộc agent tách bằng chứng khỏi phỏng đoán. Khi các phát hiện chỉ ra một bản sửa, hãy bắt đầu bản sửa đó như một task mới.
 
 ## Lần theo hành vi với `/how`
 

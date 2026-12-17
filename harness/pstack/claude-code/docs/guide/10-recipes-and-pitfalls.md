@@ -15,7 +15,7 @@ Cơ chế trước, lịch sử sau. Báo cáo của mỗi skill cho bạn biế
 ## Nhắc lại một báo cáo nhiều nhiễu trước khi đụng vào code
 
 ```text
-/poteto-mode đọc thread này. nhắc lại vấn đề cốt lõi bằng lời của bạn, bằng tiếng việt dễ hiểu. chưa thay đổi code nào.
+/poteto-mode đọc thread này. nhắc lại vấn đề cốt lõi bằng lời của bạn, bằng tiếng việt dễ hiểu. đừng sửa code nào vội.
 ```
 
 Một sự hiểu sai sẽ lộ ra trong phần nhắc lại, nơi việc sửa chỉ tốn một tin nhắn. Hãy giữ giả thuyết của bạn cho riêng mình đến khi agent đã nêu giả thuyết của nó. `/in-your-own-words` chỉ yêu cầu phần nhắc lại, không cần playbook.

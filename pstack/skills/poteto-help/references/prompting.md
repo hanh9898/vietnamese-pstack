@@ -8,7 +8,7 @@ Một prompt nêu ý định và phép kiểm tra hoàn thành. Playbook cung c�
 - Phép kiểm tra hoàn thành. Nó có thể pass hoặc fail. "Làm cho nó tốt hơn" và một khoảng thời gian không phải là phép kiểm tra.
 - Bằng chứng cần cho xem. Yêu cầu output lệnh thật, một video của luồng, giá trị được lưu, hoặc một con số trước và sau.
 - Những gì người dùng đã biết. Một triệu chứng, một bước tái hiện, một log, hoặc một link tiết kiệm cho agent một lần tìm kiếm.
-- Các ràng buộc thật. "repro first", "don't change any code yet", "zero behavior change", và "let me review before proceeding" (hoặc "tái hiện trước", "chưa sửa code", "không thay đổi hành vi", "để tôi review trước khi làm tiếp") mỗi cái đều thay đổi điều agent làm.
+- Các ràng buộc thật. "repro first", "don't change any code yet", "zero behavior change", và "let me review before proceeding" (hoặc "tái hiện trước", "đừng sửa code nào vội", "không thay đổi hành vi", "để tôi review trước khi làm tiếp") mỗi cái đều thay đổi điều agent làm.
 
 ## Bỏ ra ngoài
 
