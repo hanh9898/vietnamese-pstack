@@ -16,7 +16,7 @@ Phạm vi là những gì người dùng gọi tên. Nếu không, đó là diff
 
 Chạy bước 3 và 4 của Phase A và Phase B của skill **arena**, với bốn thay đổi. Đọc dòng `interrogate reviewers` thay cho `arena runners`. Chép các thay đổi chưa commit trong phạm vi vào mỗi worktree. Khởi chạy mỗi đối thủ dưới dạng `generalPurpose`. Thay cho task và lý do của arena, đưa cho mỗi đối thủ phạm vi, ý định, và brief này:
 
-> Hãy phá vỡ thay đổi này. Chứng minh mỗi phát hiện bằng một lượt chạy với code thật, như một test thất bại, một script tái hiện, hoặc output của lệnh cho thấy hành vi sai. Với một thiết kế hoặc kế hoạch, hãy chạy một prototype hoặc thăm dò tree hiện tại. Giữ các bản tái hiện trong worktree của riêng bạn. Báo cáo mỗi phát hiện với một tiêu đề, lệnh chính xác, output nó in ra, và output mà ý định yêu cầu. Bỏ ra ngoài bất cứ thứ gì bạn không chạy. Điều đó bao gồm style, cách đặt tên, cấu trúc, và các rủi ro cần một thay đổi trong tương lai mới trở nên quan trọng. Không có phát hiện nào là một kết quả hợp lệ.
+> Hãy phá vỡ thay đổi này. Chứng minh mỗi phát hiện bằng một lượt chạy với code thật, như một test thất bại, một script tái hiện, hoặc output của lệnh cho thấy hành vi sai. Với một thiết kế hoặc kế hoạch, hãy chạy một prototype hoặc thăm dò tree hiện tại. Giữ các bản tái hiện trong worktree của riêng bạn. Báo cáo mỗi phát hiện với một tiêu đề, lệnh chính xác, output nó in ra, và output mà ý định yêu cầu. Bỏ ra ngoài bất cứ thứ gì bạn không chạy. Điều đó bao gồm style, cách đặt tên, cấu trúc, và các rủi ro cần một thay đổi trong tương lai mới trở nên quan trọng. Nếu không tìm thấy phát hiện nào, đó vẫn là một kết quả hợp lệ.
 
 ## Kiểm chứng
 
