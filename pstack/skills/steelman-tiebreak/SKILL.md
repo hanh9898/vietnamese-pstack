@@ -31,7 +31,7 @@ Không dùng khi:
    ```
    <A>: <steelman của A>
    <B>: <steelman của B>
-   Làm <X> trước vì nó chặn <ai hoặc cái gì>; đổi thứ tự nếu <điều kiện phá luật>.
+   Làm <X> trước vì <nó chặn ai hoặc cái gì | được yêu cầu trước | có deadline dưới 24 giờ>; đổi thứ tự nếu <điều kiện phá luật>.
    ```
 
    Rồi làm tiếp ngay, không chờ trả lời ([`principle-never-block-on-the-human`](../principle-never-block-on-the-human/SKILL.md)). Nếu ai đó phản đối bằng một sự thật mới, quay lại bước 1 với sự thật đó.
