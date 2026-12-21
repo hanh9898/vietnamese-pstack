@@ -21,6 +21,7 @@ Không dùng khi:
 
 1. Kiểm tra tiền đề trong khoảng 10 giây, trước khi lập kế hoạch. Mỗi yêu cầu dựa trên một sự thật, như "test đang fail trên main" hay "PR kia đang chờ cái này". Kiểm chứng từng sự thật bằng lệnh hoặc lần đọc file rẻ nhất trên repo thật. Không lập kế hoạch cho bên nào trước khi xong bước này.
    - Một tiền đề sai: xung đột không còn. Làm việc của bên kia, ghi một dòng vào thread nói tiền đề nào sai kèm output bạn thấy, và dừng skill ở đây.
+   - Cả hai tiền đề sai: không bên nào còn lý do để đi trước. Làm theo thứ tự được yêu cầu, ghi một dòng kèm output cho mỗi tiền đề, và dừng skill ở đây.
    - Không kiểm chứng được trong 10 giây: coi tiền đề là đúng, ghi rõ là chưa kiểm chứng, và đi tiếp.
 2. Steelman từng bên bằng một dòng: lập luận mạnh nhất cho việc của họ đi trước, mạnh hơn cách chính họ đã viết. Nếu không viết được một dòng mạnh cho một bên, bạn chưa hiểu yêu cầu đó. Đọc lại thread, đừng đoán.
 3. Phân xử bằng một luật: **việc đang chặn người khác thì làm trước.** "Chặn" nghĩa là bạn chỉ ra được một người hoặc một PR không thể tiến lên cho đến khi việc đó xong. Nếu cả hai cùng chặn, việc chặn nhiều người hơn đi trước. Nếu hai bên chặn ngang nhau, hoặc không bên nào chặn ai, làm việc được yêu cầu trước và xếp việc kia ngay sau.
