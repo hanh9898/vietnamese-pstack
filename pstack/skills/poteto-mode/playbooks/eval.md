@@ -10,7 +10,7 @@
 - Làm sạch tên thư mục và slug. Dùng những tên mang dáng dự án mà một người dùng có thể chọn.
 - Đừng nói với ứng viên rằng có các ứng viên khác tồn tại.
 - Giám khảo có thể biết mình đang chấm, nhưng chỉ xem kết quả gắn nhãn trung lập, không thấy tên model tạo ra từng kết quả.
-- So sánh hai biến thể: một giám khảo chấm cả hai tập trong một lượt duy nhất trên một thang điểm, không biết mỗi tập đến từ đâu. Khi chấm theo cặp, đảo thứ tự A/B qua hai lượt để giảm thiên lệch vị trí; tính là hòa nếu đổi thứ tự làm đổi bên thắng. Kiểm tra xem bên thắng có chỉ đơn giản là viết dài hơn không.
+- So sánh hai biến thể: một giám khảo chấm cả hai tập trên cùng một thang điểm, không biết mỗi tập đến từ đâu. Khi chấm theo cặp, đảo thứ tự A/B qua hai lượt để giảm thiên lệch vị trí; tính là hòa nếu đổi thứ tự làm đổi bên thắng. Kiểm tra xem bên thắng có chỉ đơn giản là viết dài hơn không.
 
 **Các bước:**
 
