@@ -83,6 +83,7 @@ Câu trả lời mặc định là `/poteto-mode`, chạy hầu hết các skill
 | Nắm lại những gì đã thay đổi trong chat này kể từ tin nhắn cuối của họ, bằng lời lẽ đơn giản và hình minh họa nhỏ, với mọi mục đang chờ họ được liệt kê và có thể quyết định chỉ từ câu trả lời | [`/ketchup`](../ketchup/SKILL.md) |
 | Nắm lại như `/ketchup`, trong một video slide ngắn có phụ đề, với các quyết định đang chờ dưới dạng chữ bên dưới | [`/ketchup-video`](../ketchup-video/SKILL.md) |
 | Biết một diff nhỏ có thể làm hỏng gì bên ngoài nó | [`/blast-radius`](../blast-radius/SKILL.md) |
+| Phân xử khi hai người đưa ra ưu tiên trái nhau trong cùng một thread, sau khi kiểm tra tiền đề của mỗi bên | [`/steelman-tiebreak`](../steelman-tiebreak/SKILL.md) |
 | Chốt type và hình dạng module trước khi viết code vượt qua ranh giới hàm | [`/architect`](../architect/SKILL.md) |
 | Có nhiều lần thử cho cùng một brief, được gộp thành cái tốt nhất | [`/arena`](../arena/SKILL.md) |
 | Chạy các phép kiểm tra song song trên các lát cắt, hoặc cho các worker đua nhau, dưới dạng cloud agent | [`/swarm`](../swarm/SKILL.md) |
