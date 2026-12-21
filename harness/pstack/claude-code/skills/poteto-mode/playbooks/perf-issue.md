@@ -1,6 +1,6 @@
 ### Perf issue
 
-**Bạn sở hữu câu chuyện đo đạc. Lập kế hoạch, review, kiểm chứng các con số.** Gắn mọi bản sửa với một phép đo, đừng đọc source thay cho việc đo.
+**Bạn chịu trách nhiệm về câu chuyện đo đạc. Lập kế hoạch, review, kiểm chứng các con số.** Gắn mọi bản sửa với một phép đo, đừng đọc source thay cho việc đo.
 
 1. Thu một trace baseline qua control skill tương ứng. Thẩm định baseline, và mọi con số sau đó, bằng skill **benchmark-checklist**.
 2. Lần theo code để đặt nền cho các giả thuyết. Đừng tuyên bố một trần hiệu năng khi chưa chạy nó trước.
@@ -14,7 +14,7 @@
    7. Làm nó rẻ hơn.
 
    Khi một câu thần chú sớm hơn đạt được mục tiêu, hãy dừng.
-3. Lập kế hoạch bản sửa từ trace. Nếu nó vượt qua ranh giới hàm, chạy `architect` trước. Giao phần cài đặt cho một subagent dùng model perf-issue đã cấu hình của bạn (mặc định `claude-opus-5-5-xhigh-fast`). Chọn mức suy luận của từng subagent cho công việc, theo phần Subagent. Review diff. Thu một trace sau khi sửa.
+3. Lập kế hoạch bản sửa từ trace. Nếu nó vượt qua ranh giới hàm, chạy `architect` trước. Giao việc thực hiện bản sửa cho một subagent dùng model perf-issue đã cấu hình của bạn (mặc định `claude-opus-5-5-xhigh-fast`). Chọn mức suy luận của từng subagent cho công việc, theo phần Subagent. Review diff. Thu một trace sau khi sửa.
    Áp dụng principle skill **sequence-verifiable-units**, kiểm chứng từng lần thử trước khi thử lần tiếp theo.
 4. Parse và so sánh các artifact (JSON sang sqlite, diff). "Chưa kết luận được" hoặc sai bề mặt không phải là pass. Hãy gắn cờ nó.
 5. Trích dẫn phép đo trong PR.
