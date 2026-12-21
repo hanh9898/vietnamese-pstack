@@ -63,10 +63,10 @@ Mỗi worker sở hữu một package. Cha chờ mọi lát cắt và trả về
 ## Review một branch với thái độ hoài nghi
 
 ```text
-/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. chưa thay đổi gì cả. không bắt bẻ vặt trừ khi đó là bug hoặc hồi quy hành vi thật.
+/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. đừng thay đổi gì vội. không bắt bẻ vặt trừ khi đó là bug hoặc hồi quy hành vi thật.
 ```
 
-Các điều kiện kèm theo làm việc thật. "chưa thay đổi gì cả" giữ nó ở chế độ chỉ đọc, và quy tắc về bắt bẻ vặt lọc trước nhiễu để các phát hiện đã kiểm chứng đáng thời gian của bạn.
+Các điều kiện kèm theo làm việc thật. "đừng thay đổi gì vội" giữ nó ở chế độ chỉ đọc, và quy tắc về bắt bẻ vặt lọc trước nhiễu để các phát hiện đã kiểm chứng đáng thời gian của bạn.
 
 ## Sửa bug thông qua một test thất bại
 

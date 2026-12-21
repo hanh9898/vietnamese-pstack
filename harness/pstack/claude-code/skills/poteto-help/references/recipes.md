@@ -33,7 +33,7 @@ Thay vào đường dẫn, skill, và phép kiểm tra hoàn thành thật. Các
 
 ## Review và ship
 
-- `/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. chưa thay đổi gì. không bắt lỗi vặt trừ khi đó là bug hoặc hồi quy thật.` Đọc cả danh sách Đã bỏ.
+- `/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. đừng thay đổi gì vội. không bắt lỗi vặt trừ khi đó là bug hoặc hồi quy thật.` Đọc cả danh sách Đã bỏ.
 - `/create-formal-verification-skill chứng minh <tính chất> đúng trong <module>, kể cả khi <các bước> xen kẽ nhau hoặc retry.` Sau các lần merge hoặc refactor trong code đó: `/maintain-formal-verification-skill`.
 - `/swarm kiểm tra mọi package trong <dir> với check script của nó. mỗi package một worker. một báo cáo.`
 - `/poteto-mode mở pr. các commit nhỏ có thứ tự, bằng chứng trong mô tả.`
