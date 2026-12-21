@@ -23,7 +23,7 @@ Không dùng khi:
    - Một tiền đề sai: xung đột không còn. Làm việc của bên kia, ghi một dòng vào thread nói tiền đề nào sai kèm output bạn thấy, và dừng skill ở đây.
    - Không kiểm chứng được trong 10 giây: coi tiền đề là đúng, ghi rõ là chưa kiểm chứng, và đi tiếp.
 2. Steelman từng bên bằng một dòng: lập luận mạnh nhất cho việc của họ đi trước, mạnh hơn cách chính họ đã viết. Nếu không viết được một dòng mạnh cho một bên, bạn chưa hiểu yêu cầu đó. Đọc lại thread, đừng đoán.
-3. Phân xử bằng một luật: **việc đang chặn người khác thì làm trước.** "Chặn" nghĩa là bạn chỉ ra được một người hoặc một PR không thể tiến lên cho đến khi việc đó xong. Nếu cả hai cùng chặn, việc chặn nhiều người hơn đi trước. Nếu không bên nào chặn ai, làm việc được yêu cầu trước và xếp việc kia ngay sau.
+3. Phân xử bằng một luật: **việc đang chặn người khác thì làm trước.** "Chặn" nghĩa là bạn chỉ ra được một người hoặc một PR không thể tiến lên cho đến khi việc đó xong. Nếu cả hai cùng chặn, việc chặn nhiều người hơn đi trước. Nếu hai bên chặn ngang nhau, hoặc không bên nào chặn ai, làm việc được yêu cầu trước và xếp việc kia ngay sau.
    - Phá luật này chỉ khi việc kia có deadline dưới 24 giờ được nêu trong thread.
 4. Đăng phán quyết vào thread, đúng 3 dòng:
 
