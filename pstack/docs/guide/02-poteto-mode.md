@@ -45,7 +45,7 @@ Một prompt hữu ích chứa tối đa năm thứ, và mỗi thứ gói gọn 
 - **Cách kiểm tra đã xong.** Nó phải có thể pass hoặc fail. "Làm cho nó tốt hơn" và "làm trong một tiếng" không phải là cách kiểm tra.
 - **Bằng chứng bạn muốn thấy.** Yêu cầu output thật của lệnh, video của luồng thao tác, giá trị được lưu, hoặc con số trước và sau.
 - **Những gì bạn đã biết.** Một triệu chứng, một bước tái hiện, một dòng log, hoặc một link giúp agent đỡ phải tìm kiếm.
-- **Các ràng buộc thật.** "tái hiện trước", "chưa thay đổi code nào", "không thay đổi hành vi", và "để tôi review trước khi làm tiếp" mỗi cái đều thay đổi việc agent làm.
+- **Các ràng buộc thật.** "tái hiện trước", "đừng sửa code nào vội", "không thay đổi hành vi", và "để tôi review trước khi làm tiếp" mỗi cái đều thay đổi việc agent làm.
 
 Đây là một prompt có đủ cả năm:
 
@@ -61,7 +61,7 @@ Có hai thứ nên bỏ ra:
 Với một báo cáo nhiều nhiễu, như một thread dài hay một bug mơ hồ, hãy biến việc nhắc lại thành bước đầu tiên:
 
 ```text
-/poteto-mode đọc thread này. nhắc lại vấn đề cốt lõi bằng lời của bạn, bằng tiếng việt dễ hiểu. chưa thay đổi code nào.
+/poteto-mode đọc thread này. nhắc lại vấn đề cốt lõi bằng lời của bạn, bằng tiếng việt dễ hiểu. đừng sửa code nào vội.
 ```
 
 Một sự hiểu sai sẽ lộ ra trong phần nhắc lại, trước khi có bất kỳ dòng code nào. Sửa nó ở đó, và bạn chỉ tốn một tin nhắn thay vì một bản sửa sai. Nếu chỉ cần phần nhắc lại, không cần playbook, hãy chạy [`/in-your-own-words`](../../skills/in-your-own-words/SKILL.md). Nó nhắc lại những gì agent nghĩ là mục tiêu của bạn và vấn đề bạn đang cố giải quyết.
@@ -105,10 +105,10 @@ Ngắn vẫn hiệu quả vì playbook giữ cấu trúc, và Custom Mode giữ 
 Một chat dài tích lũy context từ task trước. Khi bạn đổi chủ đề, hãy nói ra:
 
 ```text
-/poteto-mode task mới. tìm hiểu tại sao cache entry vẫn còn sau khi logout. chưa thay đổi code nào.
+/poteto-mode task mới. tìm hiểu tại sao cache entry vẫn còn sau khi logout. đừng sửa code nào vội.
 ```
 
-"task mới" báo cho `/poteto-mode` khớp lại từ đầu thay vì tiếp tục playbook trước. "chưa thay đổi code nào" ghim task này vào Investigation. Không có hai cụm từ đó, một mode đang giữa chừng Feature có xu hướng coi câu hỏi của bạn là bước feature tiếp theo.
+"task mới" báo cho `/poteto-mode` khớp lại từ đầu thay vì tiếp tục playbook trước. "đừng sửa code nào vội" ghim task này vào Investigation. Không có hai cụm từ đó, một mode đang giữa chừng Feature có xu hướng coi câu hỏi của bạn là bước feature tiếp theo.
 
 ## Cho công việc song song một máy riêng
 

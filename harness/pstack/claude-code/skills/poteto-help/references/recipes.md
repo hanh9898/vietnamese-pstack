@@ -7,7 +7,7 @@ Thay vào đường dẫn, skill, và phép kiểm tra hoàn thành thật. Các
 - `/poteto-mode đọc <thread>. nhắc lại vấn đề gốc bằng lời của bạn, bằng ngôn ngữ đơn giản.`
 - `/in-your-own-words <yêu cầu dài hoặc lộn xộn>`
 - `/sharpen <prompt bạn sắp gửi>`
-- `/poteto-mode điều tra tại sao <triệu chứng>. cho tôi biết những gì ta đã biết, dữ liệu bạn đã dùng, và các giả thuyết tốt nhất của bạn. chưa sửa code.`
+- `/poteto-mode điều tra tại sao <triệu chứng>. cho tôi biết những gì ta đã biết, dữ liệu bạn đã dùng, và các giả thuyết tốt nhất của bạn. đừng sửa code nào vội.`
 - `dùng /how để hiểu <subsystem>. rồi dùng /why để tìm hiểu tại sao gần đây nó bị hỏng.`
 - `/recall việc tôi làm với <chủ đề> tuần trước, rồi đọc <issue>.`
 - `/teach tôi tại sao bạn cài đặt theo cách này mà không phải <cách khác>. bạn đã đánh đổi gì?`
@@ -33,7 +33,7 @@ Thay vào đường dẫn, skill, và phép kiểm tra hoàn thành thật. Các
 
 ## Review và ship
 
-- `/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. chưa thay đổi gì. không bắt lỗi vặt trừ khi đó là bug hoặc hồi quy thật.` Đọc cả danh sách Đã bỏ.
+- `/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. đừng thay đổi gì vội. không bắt lỗi vặt trừ khi đó là bug hoặc hồi quy thật.` Đọc cả danh sách Đã bỏ.
 - `/create-formal-verification-skill chứng minh <tính chất> đúng trong <module>, kể cả khi <các bước> xen kẽ nhau hoặc retry.` Sau các lần merge hoặc refactor trong code đó: `/maintain-formal-verification-skill`.
 - `/swarm kiểm tra mọi package trong <dir> với check script của nó. mỗi package một worker. một báo cáo.`
 - `/poteto-mode mở pr. các commit nhỏ có thứ tự, bằng chứng trong mô tả.`

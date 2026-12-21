@@ -15,7 +15,7 @@ Cơ chế trước, lịch sử sau. Báo cáo của mỗi skill cho bạn biế
 ## Nhắc lại một báo cáo nhiều nhiễu trước khi đụng vào code
 
 ```text
-/poteto-mode đọc thread này. nhắc lại vấn đề cốt lõi bằng lời của bạn, bằng tiếng việt dễ hiểu. chưa thay đổi code nào.
+/poteto-mode đọc thread này. nhắc lại vấn đề cốt lõi bằng lời của bạn, bằng tiếng việt dễ hiểu. đừng sửa code nào vội.
 ```
 
 Một sự hiểu sai sẽ lộ ra trong phần nhắc lại, nơi việc sửa chỉ tốn một tin nhắn. Hãy giữ giả thuyết của bạn cho riêng mình đến khi agent đã nêu giả thuyết của nó. `/in-your-own-words` chỉ yêu cầu phần nhắc lại, không cần playbook.
@@ -63,10 +63,10 @@ Mỗi worker sở hữu một package. Cha chờ mọi lát cắt và trả về
 ## Review một branch với thái độ hoài nghi
 
 ```text
-/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. chưa thay đổi gì cả. không bắt bẻ vặt trừ khi đó là bug hoặc hồi quy hành vi thật.
+/interrogate toàn bộ branch, nhưng với thái độ hoài nghi. đừng thay đổi gì vội. không bắt bẻ vặt trừ khi đó là bug hoặc hồi quy hành vi thật.
 ```
 
-Các điều kiện kèm theo làm việc thật. "chưa thay đổi gì cả" giữ nó ở chế độ chỉ đọc, và quy tắc về bắt bẻ vặt lọc trước nhiễu để các phát hiện đã kiểm chứng đáng thời gian của bạn.
+Các điều kiện kèm theo làm việc thật. "đừng thay đổi gì vội" giữ nó ở chế độ chỉ đọc, và quy tắc về bắt bẻ vặt lọc trước nhiễu để các phát hiện đã kiểm chứng đáng thời gian của bạn.
 
 ## Sửa bug thông qua một test thất bại
 

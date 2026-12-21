@@ -37,7 +37,7 @@ Cả hai playbook perf đều chạy [`/benchmark-checklist`](../../skills/bench
 Đôi khi bạn muốn biết nguyên nhân trước mọi bản sửa. Với một triệu chứng đang diễn ra, như rò rỉ bộ nhớ, CPU quay vòng khi rảnh, hoặc lỗi hiển thị, [playbook Runtime forensics](../../skills/poteto-mode/playbooks/runtime-forensics.md) gắn công cụ đo vào tiến trình đang chạy. Với một profile bạn đã thu sẵn, [playbook Trace forensics](../../skills/poteto-mode/playbooks/trace-forensics.md) đọc artifact đó và ánh xạ frame nóng về source. Cả hai trả về một chẩn đoán, không phải một bản sửa:
 
 ```text
-/poteto-mode đây là cpuprofile từ lần khởi động chậm. cho tôi biết thời gian đi đâu và những dòng source nào chịu trách nhiệm. chưa sửa gì.
+/poteto-mode đây là cpuprofile từ lần khởi động chậm. cho tôi biết thời gian đi đâu và những dòng source nào chịu trách nhiệm. đừng sửa gì vội.
 ```
 
 ## Viết test thất bại trước với `/tdd`
